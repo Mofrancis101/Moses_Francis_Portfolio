@@ -1,5 +1,7 @@
 import { Download } from "lucide-react";
 
+import { RESUME_PATH } from "@/lib/site";
+
 export default function Resume() {
   return (
     <main className="bg-page text-slate-900 flex-1">
@@ -12,7 +14,7 @@ export default function Resume() {
         </p>
 
         <a
-          href="/Moses_Francis_Resume.pdf"
+          href={RESUME_PATH}
           download
           className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition mb-8"
         >
@@ -21,7 +23,7 @@ export default function Resume() {
         </a>
 
         <iframe
-          src="/Moses_Francis_Resume.pdf"
+          src={RESUME_PATH}
           title="My Professional Resume"
           className="w-full h-250 border border-slate-200 rounded-lg shadow-sm"
         />
