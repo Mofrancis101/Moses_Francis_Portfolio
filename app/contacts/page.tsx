@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 import {
   ArrowUpRight,
@@ -162,10 +163,14 @@ export default function Contact() {
               <h2 id="edu-heading" className="text-lg font-bold">
                 Currently studying
               </h2>
-              <div className="mt-5 flex gap-4">
-                <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-slate-900 text-white">
-                  <GraduationCap size={24} aria-hidden="true" />
-                </span>
+              <div className="mt-5 flex items-center gap-4">
+                <Image
+                  src="/NDSUlogo.jpeg"
+                  alt="North Dakota State University logo"
+                  width={236}
+                  height={147}
+                  className="h-auto w-24 shrink-0 rounded-md"
+                />
                 <div>
                   <p className="font-semibold">North Dakota State University</p>
                   <p className="text-sm text-slate-600">B.S. in Computer Science</p>

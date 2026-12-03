@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function About() {
   const skills = [
     "JavaScript",
@@ -61,7 +63,15 @@ export default function About() {
             Education
           </h2>
 
-          <div className="bg-white p-6 rounded-lg shadow-sm">
+          <div className="bg-white p-6 rounded-lg shadow-sm flex flex-col sm:flex-row sm:items-center gap-6">
+            <Image
+              src="/NDSUlogo.jpeg"
+              alt="North Dakota State University logo"
+              width={236}
+              height={147}
+              className="h-auto w-30 shrink-0"
+            />
+            <div>
             <h3 className="text-xl font-bold">North Dakota State University</h3>
 
             <p className="text-slate-600 mt-2">
@@ -73,6 +83,7 @@ export default function About() {
             </p>
 
             <p className="text-slate-500">Fargo, North Dakota</p>
+            </div>
           </div>
         </section>
 
