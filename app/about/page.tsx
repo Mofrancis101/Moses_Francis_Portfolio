@@ -4,6 +4,7 @@ export default function About() {
     "TypeScript",
     "Python",
     "Java",
+    "PHP",
     "C#",
     "React",
     "Next.js",
@@ -16,7 +17,7 @@ export default function About() {
   ];
 
   return (
-    <main className="bg-slate-50 text-slate-900 flex-1">
+    <main className="bg-page text-slate-900 flex-1">
       <div className="max-w-5xl mx-auto px-8 py-16">
         <h1 className="text-4xl font-bold mb-8">About Me</h1>
 

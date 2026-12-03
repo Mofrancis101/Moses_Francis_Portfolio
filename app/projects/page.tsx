@@ -16,7 +16,7 @@ export default function Projects() {
   const completed = projects.filter((p) => p.status === "completed");
 
   return (
-    <main className="flex-1 bg-slate-50 text-slate-900">
+    <main className="flex-1 bg-page text-slate-900">
       <div className="mx-auto max-w-6xl px-6 py-16 sm:px-8 lg:py-20">
         {/* Introduction */}
         <header className="max-w-3xl">

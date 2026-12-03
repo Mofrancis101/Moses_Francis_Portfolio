@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="bg-slate-50 text-slate-900 flex-1">
+    <main className="bg-page text-slate-900 flex-1">
       <section className="max-w-7xl mx-auto px-8 py-20 grid md:grid-cols-2 gap-12 items-center">
         {/* Introduction */}
         <div>
