@@ -1,6 +1,6 @@
 /** Shared contact details used across the site (Contact page, footer, resume page). */
 
-export const RESUME_PATH = "/Moses_Francis_Resume_Updated.pdf";
+export const RESUME_PATH = "/Moses_Francis_Resume.pdf";
 
 export const EMAIL = "mosesfrancis783@gmail.com";
 
